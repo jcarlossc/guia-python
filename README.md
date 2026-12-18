@@ -383,525 +383,524 @@ Fundamentos de redes e web
 * Uvicorn.
 * Gunicorn.
 ### Desenvolvimento profissional de APIs
-- [ ] Criação de endpoints.
-- [ ] CRUD.
-- [ ] Validação de requisições.
-- [ ] Serialização.
-- [ ] Documentação OpenAPI.
-- [ ] Swagger.
-- [ ] Autenticação.
-- [ ] Autorização.
-- [ ] JWT.
-- [ ] OAuth 2.0.
-- [ ] API Keys.
-- [ ] Rate Limiting.
-- [ ] Paginação.
-- [ ] Filtros.
-- [ ] Versionamento de API.
-- [ ] Middleware.
-- [ ] Tratamento global de exceções.
-- [ ] Cache.
-- [ ] Testes de integração.
-- [ ] Monitoramento de APIs.
-13. Concorrência, paralelismo e programação assíncrona
-- [ ] Programação síncrona.
-- [ ] Programação assíncrona.
-- [ ] Concorrência.
-- [ ] Paralelismo.
-- [ ] Threads.
-- [ ] Processos.
-- [ ] Threading.
-- [ ] Multiprocessing.
-- [ ] Concurrent Futures.
-- [ ] ThreadPoolExecutor.
-- [ ] ProcessPoolExecutor.
-- [ ] Asyncio.
-- [ ] Coroutines.
-- [ ] async e await.
-- [ ] Tasks.
-- [ ] Futures.
-- [ ] Event Loop.
-- [ ] Async Context Managers.
-- [ ] Async Iterators.
-- [ ] Async Generators.
-- [ ] Async Queues.
-- [ ] Locks.
-- [ ] Semaphores.
-- [ ] Race Conditions.
-- [ ] Deadlocks.
-- [ ] Producer-Consumer.
-- [ ] Comunicação entre processos.
-- [ ] I/O Bound.
-- [ ] CPU Bound.
-- [ ] Limitações do GIL.
-- [ ] Free-threaded Python.
-14. Testes de software e qualidade
-Tipos de testes
-- [ ] Testes unitários.
-- [ ] Testes de integração.
-- [ ] Testes funcionais.
-- [ ] Testes de sistema.
-- [ ] Testes de regressão.
-- [ ] Testes de aceitação.
-- [ ] Testes de carga.
-- [ ] Testes de desempenho.
-- [ ] Testes de contrato.
-- [ ] Testes de segurança.
-Ferramentas
-- [ ] unittest.
-- [ ] pytest.
-- [ ] pytest-cov.
-- [ ] pytest-mock.
-- [ ] pytest-asyncio.
-- [ ] Hypothesis.
-- [ ] Factory Boy.
-- [ ] Faker.
-- [ ] Coverage.
-- [ ] Tox.
-Técnicas e conceitos
-- [ ] Fixtures.
-- [ ] Parametrização.
-- [ ] Mocks.
-- [ ] Stubs.
-- [ ] Spies.
-- [ ] Monkeypatch.
-- [ ] Test Doubles.
-- [ ] Testes de exceções.
-- [ ] Testes de integração com banco.
-- [ ] Testes de APIs.
-- [ ] Cobertura de código.
-- [ ] Cobertura de branches.
-- [ ] Testes determinísticos.
-- [ ] Isolamento de testes.
-- [ ] Pirâmide de testes.
-- [ ] TDD.
-- [ ] BDD.
-15. Engenharia de software e arquitetura
+* Criação de endpoints.
+* CRUD.
+* Validação de requisições.
+* Serialização.
+* Documentação OpenAPI.
+* Swagger.
+* Autenticação.
+* Autorização.
+* JWT.
+* OAuth 2.0.
+* API Keys.
+* Rate Limiting.
+* Paginação.
+* Filtros.
+* Versionamento de API.
+* Middleware.
+* Tratamento global de exceções.
+* Cache.
+* Testes de integração.
+* Monitoramento de APIs.
+## 13. Concorrência, paralelismo e programação assíncrona
+* Programação síncrona.
+* Programação assíncrona.
+* Concorrência.
+* Paralelismo.
+* Threads.
+* Processos.
+* Threading.
+* Multiprocessing.
+* Concurrent Futures.
+* ThreadPoolExecutor.
+* ProcessPoolExecutor.
+* Asyncio.
+* Coroutines.
+* async e await.
+* Tasks.
+* Futures.
+* Event Loop.
+* Async Context Managers.
+* Async Iterators.
+* Async Generators.
+* Async Queues.
+* Locks.
+* Semaphores.
+* Race Conditions.
+* Deadlocks.
+* Producer-Consumer.
+* Comunicação entre processos.
+* I/O Bound.
+* CPU Bound.
+* Limitações do GIL.
+* Free-threaded Python.
+## 14. Testes de software e qualidade
+### Tipos de testes
+* Testes unitários.
+* Testes de integração.
+* Testes funcionais.
+* Testes de sistema.
+* Testes de regressão.
+* Testes de aceitação.
+* Testes de carga.
+* Testes de desempenho.
+* Testes de contrato.
+### Ferramentas
+* unittest.
+* pytest.
+* pytest-cov.
+* pytest-mock.
+* pytest-asyncio.
+* Hypothesis.
+* Factory Boy.
+* Faker.
+* Coverage.
+* Tox.
+### Técnicas e conceitos
+* Fixtures.
+* Parametrização.
+* Mocks.
+* Stubs.
+* Spies.
+* Monkeypatch.
+* Test Doubles.
+* Testes de exceções.
+* Testes de integração com banco.
+* Testes de APIs.
+* Cobertura de código.
+* Cobertura de branches.
+* Testes determinísticos.
+* Isolamento de testes.
+* Pirâmide de testes.
+* TDD.
+* BDD.
+## 15. Engenharia de software e arquitetura
 Esta área é especialmente importante para deixar de escrever scripts isolados e começar a desenvolver aplicações profissionais.
-Princípios e boas práticas
-- [ ] Clean Code.
-- [ ] DRY.
-- [ ] KISS.
-- [ ] YAGNI.
-- [ ] SOLID.
-- [ ] Separation of Concerns.
-- [ ] Single Responsibility.
-- [ ] Dependency Injection.
-- [ ] Inversion of Control.
-- [ ] High Cohesion.
-- [ ] Low Coupling.
-- [ ] Fail Fast.
-- [ ] Defensive Programming.
-- [ ] Composition over Inheritance.
-Padrões de projeto (Design Patterns)
-Criacionais
-- [ ] Factory Method.
-- [ ] Abstract Factory.
-- [ ] Builder.
-- [ ] Prototype.
-- [ ] Singleton.
-Estruturais
-- [ ] Adapter.
-- [ ] Bridge.
-- [ ] Composite.
-- [ ] Decorator.
-- [ ] Facade.
-- [ ] Flyweight.
-- [ ] Proxy.
-Comportamentais
-- [ ] Chain of Responsibility.
-- [ ] Command.
-- [ ] Iterator.
-- [ ] Mediator.
-- [ ] Memento.
-- [ ] Observer.
-- [ ] State.
-- [ ] Strategy.
-- [ ] Template Method.
-- [ ] Visitor.
-Arquiteturas de software
-- [ ] Arquitetura em camadas.
-- [ ] MVC.
-- [ ] MVP.
-- [ ] MVVM.
-- [ ] Clean Architecture.
-- [ ] Hexagonal Architecture.
-- [ ] Ports and Adapters.
-- [ ] Domain-Driven Design (DDD).
-- [ ] Event-Driven Architecture.
-- [ ] Microservices.
-- [ ] Monólitos modulares.
-- [ ] CQRS.
-- [ ] Event Sourcing.
-- [ ] Arquitetura orientada a serviços (SOA).
-16. Logging, observabilidade e monitoramento
-- [ ] Módulo logging.
-- [ ] Níveis de log.
-- [ ] Loggers.
-- [ ] Handlers.
-- [ ] Formatters.
-- [ ] Logging estruturado.
-- [ ] Rotação de logs.
-- [ ] Logs em JSON.
-- [ ] Rastreamento de erros.
-- [ ] Stack Trace.
-- [ ] Métricas.
-- [ ] Tracing distribuído.
-- [ ] Health Checks.
-- [ ] OpenTelemetry.
-- [ ] Prometheus.
-- [ ] Grafana.
-- [ ] Sentry.
-- [ ] Monitoramento de aplicações.
-- [ ] Monitoramento de recursos.
-17. Segurança em Python
-- [ ] Princípios de segurança da informação.
-- [ ] OWASP Top 10.
-- [ ] Validação e sanitização de entradas.
-- [ ] SQL Injection.
-- [ ] XSS.
-- [ ] CSRF.
-- [ ] SSRF.
-- [ ] Autenticação segura.
-- [ ] Autorização.
-- [ ] Hashing.
-- [ ] Salt.
-- [ ] Criptografia simétrica.
-- [ ] Criptografia assimétrica.
-- [ ] HTTPS e TLS.
-- [ ] Gestão de segredos.
-- [ ] Variáveis de ambiente.
-- [ ] Proteção de credenciais.
-- [ ] Controle de permissões.
-- [ ] Dependências vulneráveis.
-- [ ] Bandit.
-- [ ] pip-audit.
-- [ ] Safety.
-- [ ] Segurança de APIs.
-- [ ] LGPD e proteção de dados.
-18. Git, GitHub e controle de versão
-- [ ] Git.
-- [ ] GitHub.
-- [ ] GitLab.
-- [ ] Bitbucket.
-- [ ] Repositórios.
-- [ ] Commits.
-- [ ] Branches.
-- [ ] Merge.
-- [ ] Rebase.
-- [ ] Cherry-pick.
-- [ ] Pull Requests.
-- [ ] Code Review.
-- [ ] Tags.
-- [ ] Releases.
-- [ ] Versionamento Semântico.
-- [ ] Conventional Commits.
-- [ ] Git Flow.
-- [ ] Resolução de conflitos.
-- [ ] .gitignore.
-- [ ] GitHub Actions.
-- [ ] CI/CD.
-- [ ] Release automation.
-- [ ] Pre-commit.
-19. CI/CD, DevOps e infraestrutura
-- [ ] Integração contínua.
-- [ ] Entrega contínua.
-- [ ] Implantação contínua.
-- [ ] Pipelines automatizados.
-- [ ] GitHub Actions.
-- [ ] GitLab CI.
-- [ ] Jenkins.
-- [ ] Docker.
-- [ ] Docker Compose.
-- [ ] Imagens e containers.
-- [ ] Dockerfile.
-- [ ] Volumes.
-- [ ] Redes de containers.
-- [ ] Kubernetes.
-- [ ] Helm.
-- [ ] Linux.
-- [ ] Shell Script.
-- [ ] Bash.
-- [ ] SSH.
-- [ ] Nginx.
-- [ ] Gunicorn.
-- [ ] Servidores.
-- [ ] Cloud Computing.
-- [ ] AWS.
-- [ ] Azure.
-- [ ] Google Cloud.
-- [ ] Terraform.
-- [ ] Ansible.
-- [ ] Infraestrutura como código (IaC).
-- [ ] Configuração por ambiente.
-- [ ] Deploy.
-- [ ] Rollback.
-- [ ] Estratégias Blue-Green e Canary.
-20. Filas, mensageria e processamento distribuído
-- [ ] Conceitos de filas.
-- [ ] Producer-Consumer.
-- [ ] Message Brokers.
-- [ ] Mensageria.
-- [ ] Pub/Sub.
-- [ ] Event Streaming.
-- [ ] RabbitMQ.
-- [ ] Apache Kafka.
-- [ ] Redis Streams.
-- [ ] Celery.
-- [ ] RQ.
-- [ ] Dramatiq.
-- [ ] Apache Pulsar.
-- [ ] Dead Letter Queue.
-- [ ] Retry.
-- [ ] Idempotência.
-- [ ] Processamento em lote.
-- [ ] Processamento em tempo real.
-- [ ] Sistemas distribuídos.
-- [ ] Consistência eventual.
-- [ ] Tolerância a falhas.
-21. Desenvolvimento de interfaces gráficas (GUI)
-- [ ] Fundamentos de interfaces gráficas.
-- [ ] Eventos e callbacks.
-- [ ] Layouts.
-- [ ] Componentes visuais.
-- [ ] Formulários.
-- [ ] Validação de campos.
-- [ ] Gerenciamento de estado.
-- [ ] Threads em interfaces gráficas.
-- [ ] Tkinter.
-- [ ] CustomTkinter.
-- [ ] PySide6.
-- [ ] PyQt6.
-- [ ] Kivy.
-- [ ] Flet.
-- [ ] Streamlit.
-- [ ] Dash.
-- [ ] NiceGUI.
-22. Desenvolvimento de aplicações científicas e análise de dados
-- [ ] NumPy.
-- [ ] Pandas.
-- [ ] Polars.
-- [ ] SciPy.
-- [ ] SymPy.
-- [ ] Matplotlib.
-- [ ] Seaborn.
-- [ ] Plotly.
-- [ ] Bokeh.
-- [ ] Statsmodels.
-- [ ] Scikit-learn.
-- [ ] Jupyter Notebook.
-- [ ] JupyterLab.
-- [ ] Análise exploratória de dados (EDA).
-- [ ] Estatística descritiva.
-- [ ] Estatística inferencial.
-- [ ] Probabilidade.
-- [ ] Álgebra linear.
-- [ ] Séries temporais.
-- [ ] Visualização de dados.
-- [ ] Feature Engineering.
-- [ ] Machine Learning.
-- [ ] Deep Learning.
-- [ ] PyTorch.
-- [ ] TensorFlow.
-- [ ] XGBoost.
-- [ ] LightGBM.
-- [ ] MLflow.
-- [ ] MLOps.
-23. Engenharia de dados
-- [ ] ETL.
-- [ ] ELT.
-- [ ] Pipelines de dados.
-- [ ] Ingestão de dados.
-- [ ] Transformação de dados.
-- [ ] Qualidade de dados.
-- [ ] Validação de dados.
-- [ ] Data Cleaning.
-- [ ] Data Warehouse.
-- [ ] Data Lake.
-- [ ] Lakehouse.
-- [ ] Modelagem dimensional.
-- [ ] Star Schema.
-- [ ] Snowflake Schema.
-- [ ] Data Marts.
-- [ ] CDC (Change Data Capture).
-- [ ] Batch Processing.
-- [ ] Stream Processing.
-- [ ] Apache Airflow.
-- [ ] Prefect.
-- [ ] Dagster.
-- [ ] Apache Spark.
-- [ ] PySpark.
-- [ ] Apache Flink.
-- [ ] DuckDB.
-- [ ] dbt.
-- [ ] Great Expectations.
-- [ ] Pandera.
-- [ ] Delta Lake.
-- [ ] Apache Iceberg.
-- [ ] Apache Parquet.
-- [ ] Data Governance.
-- [ ] Data Lineage.
-- [ ] Data Catalog.
-24. Inteligência artificial e integração com LLMs
-- [ ] Fundamentos de IA.
-- [ ] Machine Learning.
-- [ ] Redes neurais.
-- [ ] Processamento de linguagem natural.
-- [ ] LLMs.
-- [ ] Engenharia de prompts.
-- [ ] Tokens.
-- [ ] Embeddings.
-- [ ] Vetores.
-- [ ] Bancos vetoriais.
-- [ ] RAG.
-- [ ] Fine-tuning.
-- [ ] Function Calling.
-- [ ] Structured Outputs.
-- [ ] Agentes de IA.
-- [ ] LangChain.
-- [ ] LangGraph.
-- [ ] LlamaIndex.
-- [ ] Hugging Face.
-- [ ] OpenAI API.
-- [ ] Google Gemini API.
-- [ ] Ollama.
-- [ ] ChromaDB.
-- [ ] FAISS.
-- [ ] Qdrant.
-- [ ] Avaliação de respostas de LLM.
-- [ ] Segurança e proteção contra prompt injection.
-25. Web Scraping e automação
-- [ ] Requests.
-- [ ] BeautifulSoup.
-- [ ] lxml.
-- [ ] Scrapy.
-- [ ] Selenium.
-- [ ] Playwright.
-- [ ] HTTPX.
-- [ ] APIs de terceiros.
-- [ ] Paginação.
-- [ ] Autenticação em serviços externos.
-- [ ] Tratamento de limites de requisições.
-- [ ] Rate Limits.
-- [ ] Retry.
-- [ ] Backoff.
-- [ ] Automação de tarefas.
-- [ ] Agendamento de tarefas.
-- [ ] APScheduler.
-- [ ] Automação de planilhas.
-- [ ] Automação de documentos.
-- [ ] Automação de processos empresariais.
-26. Protocolos e integrações especializadas
-- [ ] REST.
-- [ ] SOAP.
-- [ ] GraphQL.
-- [ ] WebSocket.
-- [ ] SSE.
-- [ ] gRPC.
-- [ ] Protocol Buffers.
-- [ ] MQTT.
-- [ ] AMQP.
-- [ ] TCP.
-- [ ] UDP.
-- [ ] FTP.
-- [ ] SFTP.
-- [ ] OAuth.
-- [ ] OpenID Connect.
-- [ ] Webhooks.
-- [ ] Binance API.
-- [ ] Integração com serviços financeiros.
-- [ ] Integração com ERPs.
-- [ ] Integração com CRMs.
-27. Desempenho e otimização
-- [ ] Complexidade de algoritmos.
-- [ ] Notação Big O.
-- [ ] Análise de tempo.
-- [ ] Análise de espaço.
-- [ ] Profiling.
-- [ ] Identificação de gargalos.
-- [ ] Otimização de memória.
-- [ ] Otimização de CPU.
-- [ ] Otimização de I/O.
-- [ ] Cache.
-- [ ] Memoization.
-- [ ] Lazy Evaluation.
-- [ ] Generators.
-- [ ] Vetorização.
-- [ ] NumPy Optimization.
-- [ ] Cython.
-- [ ] Numba.
-- [ ] PyPy.
-- [ ] multiprocessing.
-- [ ] Processamento assíncrono.
-- [ ] Benchmarking.
-- [ ] timeit.
-- [ ] cProfile.
-- [ ] tracemalloc.
-- [ ] py-spy.
-28. Algoritmos e ciência da computação
+### Princípios e boas práticas
+* Clean Code.
+* DRY.
+* KISS.
+* YAGNI.
+* SOLID.
+* Separation of Concerns.
+* Single Responsibility.
+* Dependency Injection.
+* Inversion of Control.
+* High Cohesion.
+* Low Coupling.
+* Fail Fast.
+* Defensive Programming.
+* Composition over Inheritance.
+### Padrões de projeto (Design Patterns)
+1. Criacionais
+* Factory Method.
+* Abstract Factory.
+* Builder.
+* Prototype.
+* Singleton.
+2. Estruturais
+* Adapter.
+* Bridge.
+* Composite.
+* Decorator.
+* Facade.
+* Flyweight.
+* Proxy.
+3. Comportamentais
+* Chain of Responsibility.
+* Command.
+* Iterator.
+* Mediator.
+* Memento.
+* Observer.
+* State.
+* Strategy.
+* Template Method.
+* Visitor.
+### Arquiteturas de software
+* Arquitetura em camadas.
+* MVC.
+* MVP.
+* MVVM.
+* Clean Architecture.
+* Hexagonal Architecture.
+* Ports and Adapters.
+* Domain-Driven Design (DDD).
+* Event-Driven Architecture.
+* Microservices.
+* Monólitos modulares.
+* CQRS.
+* Event Sourcing.
+* Arquitetura orientada a serviços (SOA).
+## 16. Logging, observabilidade e monitoramento
+* Módulo logging.
+* Níveis de log.
+* Loggers.
+* Handlers.
+* Formatters.
+* Logging estruturado.
+* Rotação de logs.
+* Logs em JSON.
+* Rastreamento de erros.
+* Stack Trace.
+* Métricas.
+* Tracing distribuído.
+* Health Checks.
+* OpenTelemetry.
+* Prometheus.
+* Grafana.
+* Sentry.
+* Monitoramento de aplicações.
+* Monitoramento de recursos.
+## 17. Segurança em Python
+* Princípios de segurança da informação.
+* OWASP Top 10.
+* Validação e sanitização de entradas.
+* SQL Injection.
+* XSS.
+* CSRF.
+* SSRF.
+* Autenticação segura.
+* Autorização.
+* Hashing.
+* Salt.
+* Criptografia simétrica.
+* Criptografia assimétrica.
+* HTTPS e TLS.
+* Gestão de segredos.
+* Variáveis de ambiente.
+* Proteção de credenciais.
+* Controle de permissões.
+* Dependências vulneráveis.
+* Bandit.
+* pip-audit.
+* Safety.
+* Segurança de APIs.
+* LGPD e proteção de dados.
+## 18. Git, GitHub e controle de versão
+* Git.
+* GitHub.
+* GitLab.
+* Bitbucket.
+* Repositórios.
+* Commits.
+* Branches.
+* Merge.
+* Rebase.
+* Cherry-pick.
+* Pull Requests.
+* Code Review.
+* Tags.
+* Releases.
+* Versionamento Semântico.
+* Conventional Commits.
+* Git Flow.
+* Resolução de conflitos.
+* .gitignore.
+* GitHub Actions.
+* CI/CD.
+* Release automation.
+* Pre-commit.
+## 19. CI/CD, DevOps e infraestrutura
+* Integração contínua.
+* Entrega contínua.
+* Implantação contínua.
+* Pipelines automatizados.
+* GitHub Actions.
+* GitLab CI.
+* Jenkins.
+* Docker.
+* Docker Compose.
+* Imagens e containers.
+* Dockerfile.
+* Volumes.
+* Redes de containers.
+* Kubernetes.
+* Helm.
+* Linux.
+* Shell Script.
+* Bash.
+* SSH.
+* Nginx.
+* Gunicorn.
+* Servidores.
+* Cloud Computing.
+* AWS.
+* Azure.
+* Google Cloud.
+* Terraform.
+* Ansible.
+* Infraestrutura como código (IaC).
+* Configuração por ambiente.
+* Deploy.
+* Rollback.
+* Estratégias Blue-Green e Canary.
+## 20. Filas, mensageria e processamento distribuído
+* Conceitos de filas.
+* Producer-Consumer.
+* Message Brokers.
+* Mensageria.
+* Pub/Sub.
+* Event Streaming.
+* RabbitMQ.
+* Apache Kafka.
+* Redis Streams.
+* Celery.
+* RQ.
+* Dramatiq.
+* Apache Pulsar.
+* Dead Letter Queue.
+* Retry.
+* Idempotência.
+* Processamento em lote.
+* Processamento em tempo real.
+* Sistemas distribuídos.
+* Consistência eventual.
+* Tolerância a falhas.
+## 21. Desenvolvimento de interfaces gráficas (GUI)
+* Fundamentos de interfaces gráficas.
+* Eventos e callbacks.
+* Layouts.
+* Componentes visuais.
+* Formulários.
+* Validação de campos.
+* Gerenciamento de estado.
+* Threads em interfaces gráficas.
+* Tkinter.
+* CustomTkinter.
+* PySide6.
+* PyQt6.
+* Kivy.
+* Flet.
+* Streamlit.
+* Dash.
+* NiceGUI.
+## 22. Desenvolvimento de aplicações científicas e análise de dados
+* NumPy.
+* Pandas.
+* Polars.
+* SciPy.
+* SymPy.
+* Matplotlib.
+* Seaborn.
+* Plotly.
+* Bokeh.
+* Statsmodels.
+* Scikit-learn.
+* Jupyter Notebook.
+* JupyterLab.
+* Análise exploratória de dados (EDA).
+* Estatística descritiva.
+* Estatística inferencial.
+* Probabilidade.
+* Álgebra linear.
+* Séries temporais.
+* Visualização de dados.
+* Feature Engineering.
+* Machine Learning.
+* Deep Learning.
+* PyTorch.
+* TensorFlow.
+* XGBoost.
+* LightGBM.
+* MLflow.
+* MLOps.
+2## 3. Engenharia de dados
+* ETL.
+* ELT.
+* Pipelines de dados.
+* Ingestão de dados.
+* Transformação de dados.
+* Qualidade de dados.
+* Validação de dados.
+* Data Cleaning.
+* Data Warehouse.
+* Data Lake.
+* Lakehouse.
+* Modelagem dimensional.
+* Star Schema.
+* Snowflake Schema.
+* Data Marts.
+* CDC (Change Data Capture).
+* Batch Processing.
+* Stream Processing.
+* Apache Airflow.
+* Prefect.
+* Dagster.
+* Apache Spark.
+* PySpark.
+* Apache Flink.
+* DuckDB.
+* dbt.
+* Great Expectations.
+* Pandera.
+* Delta Lake.
+* Apache Iceberg.
+* Apache Parquet.
+* Data Governance.
+* Data Lineage.
+* Data Catalog.
+## 24. Inteligência artificial e integração com LLMs
+* Fundamentos de IA.
+* Machine Learning.
+* Redes neurais.
+* Processamento de linguagem natural.
+* LLMs.
+* Engenharia de prompts.
+* Tokens.
+* Embeddings.
+* Vetores.
+* Bancos vetoriais.
+* RAG.
+* Fine-tuning.
+* Function Calling.
+* Structured Outputs.
+* Agentes de IA.
+* LangChain.
+* LangGraph.
+* LlamaIndex.
+* Hugging Face.
+* OpenAI API.
+* Google Gemini API.
+* Ollama.
+* ChromaDB.
+* FAISS.
+* Qdrant.
+* Avaliação de respostas de LLM.
+* Segurança e proteção contra prompt injection.
+## 25. Web Scraping e automação
+* Requests.
+* BeautifulSoup.
+* lxml.
+* Scrapy.
+* Selenium.
+* Playwright.
+* HTTPX.
+* APIs de terceiros.
+* Paginação.
+* Autenticação em serviços externos.
+* Tratamento de limites de requisições.
+* Rate Limits.
+* Retry.
+* Backoff.
+* Automação de tarefas.
+* Agendamento de tarefas.
+* APScheduler.
+* Automação de planilhas.
+* Automação de documentos.
+* Automação de processos empresariais.
+## 26. Protocolos e integrações especializadas
+* REST.
+* SOAP.
+* GraphQL.
+* WebSocket.
+* SSE.
+* gRPC.
+* Protocol Buffers.
+* MQTT.
+* AMQP.
+* TCP.
+* UDP.
+* FTP.
+* SFTP.
+* OAuth.
+* OpenID Connect.
+* Webhooks.
+* Binance API.
+* Integração com serviços financeiros.
+* Integração com ERPs.
+* Integração com CRMs.
+## 27. Desempenho e otimização
+* Complexidade de algoritmos.
+* Notação Big O.
+* Análise de tempo.
+* Análise de espaço.
+* Profiling.
+* Identificação de gargalos.
+* Otimização de memória.
+* Otimização de CPU.
+* Otimização de I/O.
+* Cache.
+* Memoization.
+* Lazy Evaluation.
+* Generators.
+* Vetorização.
+* NumPy Optimization.
+* Cython.
+* Numba.
+* PyPy.
+* multiprocessing.
+* Processamento assíncrono.
+* Benchmarking.
+* timeit.
+* cProfile.
+* tracemalloc.
+* py-spy.
+## 28. Algoritmos e ciência da computação
 Estruturas de dados
-- [ ] Arrays.
-- [ ] Listas encadeadas.
-- [ ] Pilhas.
-- [ ] Filas.
-- [ ] Filas circulares.
-- [ ] Deques.
-- [ ] Hash Tables.
-- [ ] Árvores.
-- [ ] Árvores binárias.
-- [ ] Árvores AVL.
-- [ ] Árvores Red-Black.
-- [ ] Heaps.
-- [ ] Tries.
-- [ ] Grafos.
-- [ ] Matrizes esparsas.
-Algoritmos
-- [ ] Busca linear.
-- [ ] Busca binária.
-- [ ] Busca em profundidade (DFS).
-- [ ] Busca em largura (BFS).
-- [ ] Ordenação por bolha.
-- [ ] Selection Sort.
-- [ ] Insertion Sort.
-- [ ] Merge Sort.
-- [ ] Quick Sort.
-- [ ] Heap Sort.
-- [ ] Counting Sort.
-- [ ] Radix Sort.
-- [ ] Recursão.
-- [ ] Backtracking.
-- [ ] Programação dinâmica.
-- [ ] Algoritmos gulosos.
-- [ ] Dijkstra.
-- [ ] Bellman-Ford.
-- [ ] Floyd-Warshall.
-- [ ] Kruskal.
-- [ ] Prim.
-- [ ] A*.
-- [ ] Algoritmos de hashing.
-29. Documentação e manutenção de software
-- [ ] PEP 8.
-- [ ] PEP 257.
-- [ ] PEP 484.
-- [ ] PEP 585.
-- [ ] PEP 604.
-- [ ] PEP 695.
-- [ ] Docstrings profissionais.
-- [ ] Comentários técnicos.
-- [ ] README.md.
-- [ ] CHANGELOG.md.
-- [ ] CONTRIBUTING.md.
-- [ ] LICENSE.
-- [ ] Documentação de APIs.
-- [ ] Sphinx.
-- [ ] MkDocs.
-- [ ] pdoc.
-- [ ] Versionamento Semântico.
-- [ ] Depreciação de funcionalidades.
-- [ ] Compatibilidade entre versões.
-- [ ] Refatoração.
-- [ ] Manutenção de código legado.
-30. Ferramentas que um programador Python deve conhecer
+* Arrays.
+* Listas encadeadas.
+* Pilhas.
+* Filas.
+* Filas circulares.
+* Deques.
+* Hash Tables.
+* Árvores.
+* Árvores binárias.
+* Árvores AVL.
+* Árvores Red-Black.
+* Heaps.
+* Tries.
+* Grafos.
+* Matrizes esparsas.
+### Algoritmos
+* Busca linear.
+* Busca binária.
+* Busca em profundidade (DFS).
+* Busca em largura (BFS).
+* Ordenação por bolha.
+* Selection Sort.
+* Insertion Sort.
+* Merge Sort.
+* Quick Sort.
+* Heap Sort.
+* Counting Sort.
+* Radix Sort.
+* Recursão.
+* Backtracking.
+* Programação dinâmica.
+* Algoritmos gulosos.
+* Dijkstra.
+* Bellman-Ford.
+* Floyd-Warshall.
+* Kruskal.
+* Prim.
+* A*.
+* Algoritmos de hashing.
+## 29. Documentação e manutenção de software
+* PEP 8.
+* PEP 257.
+* PEP 484.
+* PEP 585.
+* PEP 604.
+* PEP 695.
+* Docstrings profissionais.
+* Comentários técnicos.
+* README.md.
+* CHANGELOG.md.
+* CONTRIBUTING.md.
+* LICENSE.
+* Documentação de APIs.
+* Sphinx.
+* MkDocs.
+* pdoc.
+* Versionamento Semântico.
+* Depreciação de funcionalidades.
+* Compatibilidade entre versões.
+* Refatoração.
+* Manutenção de código legado.
+## 30. Ferramentas que um programador Python deve conhecer
 Categoria	Ferramentas
 IDEs e editores	VS Code, PyCharm, Cursor
 Ambientes	venv, Poetry, uv, Conda

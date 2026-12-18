@@ -901,84 +901,109 @@ Estruturas de dados
 * Refatoração.
 * Manutenção de código legado.
 ## 30. Ferramentas que um programador Python deve conhecer
-Categoria	Ferramentas
-IDEs e editores	VS Code, PyCharm, Cursor
-Ambientes	venv, Poetry, uv, Conda
-Qualidade	Ruff, Flake8, Pylint
-Tipagem	Mypy, Pyright
-Testes	pytest, unittest
-Cobertura	pytest-cov, Coverage
-Formatação	Ruff Formatter, Black
-Segurança	Bandit, pip-audit
-Versionamento	Git, GitHub
-CI/CD	GitHub Actions, GitLab CI
-Containers	Docker, Podman
-Banco de dados	DBeaver, pgAdmin
-Documentação	MkDocs, Sphinx
-Debug	pdb, debugpy
-Monitoramento	Grafana, Prometheus
-Automação	Taskipy, Make
-31. Competências profissionais
+| Categoria | Ferramentas |
+| --------- | ----------- |
+| IDEs e editores | VS Code, PyCharm, Cursor |
+| Ambientes | venv, Poetry, uv, Conda |
+| Qualidade | Ruff, Flake8, Pylint |
+| Tipagem | Mypy, Pyright |
+| Testes | pytest, unittest |
+| Cobertura | pytest-cov, Coverage |
+| Formatação | Ruff Formatter, Black |
+| Segurança | Bandit, pip-audit |
+| Versionamento | Git, GitHub |
+| CI/CD | GitHub Actions, GitLab CI |
+| Containers | Docker, Podman |
+| Banco de dados | DBeaver, pgAdmin |
+| Documentação | MkDocs, Sphinx |
+| Debug | pdb, debugpy |
+| Monitoramento | Grafana, Prometheus |
+| Automação | Taskipy, Make |
+## 31. Competências profissionais 
 Além de conhecer Python, um programador precisa desenvolver competências para trabalhar em projetos reais.
-- [ ] Pensamento lógico.
-- [ ] Resolução de problemas.
-- [ ] Decomposição de problemas complexos.
-- [ ] Leitura de documentação oficial.
-- [ ] Capacidade de pesquisar soluções.
-- [ ] Leitura de código de terceiros.
-- [ ] Análise de requisitos.
-- [ ] Levantamento de requisitos funcionais e não funcionais.
-- [ ] Modelagem de sistemas.
-- [ ] Diagramas UML.
-- [ ] Diagramas de classes.
-- [ ] Diagramas de sequência.
-- [ ] Diagramas de atividades.
-- [ ] Modelagem de processos.
-- [ ] Comunicação técnica.
-- [ ] Code Review.
-- [ ] Trabalho em equipe.
-- [ ] Metodologias ágeis (Scrum e Kanban).
-- [ ] Gestão de projetos.
-- [ ] Estimativa de tarefas.
-- [ ] Planejamento de entregas.
-- [ ] Resolução de problemas em produção.
-32. Ordem recomendada de aprendizado
+* Pensamento lógico.
+* Resolução de problemas.
+* Decomposição de problemas complexos.
+* Leitura de documentação oficial.
+* Capacidade de pesquisar soluções.
+* Leitura de código de terceiros.
+* Análise de requisitos.
+* Levantamento de requisitos funcionais e não funcionais.
+* Modelagem de sistemas.
+* Diagramas UML.
+* Diagramas de classes.
+* Diagramas de sequência.
+* Diagramas de atividades.
+* Modelagem de processos.
+* Comunicação técnica.
+* Code Review.
+* Trabalho em equipe.
+* Metodologias ágeis (Scrum e Kanban).
+* Gestão de projetos.
+* Estimativa de tarefas.
+* Planejamento de entregas.
+* Resolução de problemas em produção.
+## 32. Ordem recomendada de aprendizado
 A lista anterior é extensa. Para evitar estudar assuntos aleatoriamente, recomendo esta sequência:
-1. Nível 1 — Fundamentos
-   
-   Python básico, estruturas de dados, funções, módulos, arquivos e exceções.
-   Obrigatório
-2. Nível 2 — Python intermediário
-   
-   POO, decorators, generators, iterators, comprehensions, typing e functools.
-   Obrigatório
-3. Nível 3 — Desenvolvimento profissional
-   
-   SOLID, Design Patterns, arquitetura, Git, SQL, SQLAlchemy, testes e logging.
-   Obrigatório
-4. Nível 4 — Desenvolvimento avançado
-   
-   Concorrência, asyncio, APIs, segurança, performance e CI/CD.
-   Avançado
-5. Nível 5 — Especialização
-   
-   Engenharia de dados, ciência de dados, IA, desenvolvimento web, automação ou sistemas distribuídos.
-   Especialização
-6. Nível 6 — Arquitetura e produção
-   
-   Docker, Cloud, Kubernetes, observabilidade, escalabilidade e sistemas distribuídos.
-   Especialização avançada
+### 1. Nível 1 — Fundamentos
+* Python básico,
+* estruturas de dados,
+* funções,
+* módulos,
+* arquivos e
+* exceções.
+### 2. Nível 2 — Python intermediário
+* POO,
+* decorators,
+* generators,
+* iterators,
+* comprehensions,
+* typing e
+* functools.
+### 3. Nível 3 — Desenvolvimento profissional
+* SOLID,
+* Design Patterns,
+* arquitetura,
+* Git,
+* SQL,
+* SQLAlchemy,
+* testes e
+* logging.
+### 4. Nível 4 — Desenvolvimento avançado
+* Concorrência,
+* asyncio,
+* APIs,
+* segurança,
+* performance e
+* CI/CD.
+### 5. Nível 5 — Especialização
+* Engenharia de dados,
+* ciência de dados,
+* IA,
+* desenvolvimento web,
+* automação ou
+* sistemas distribuídos.
+### 6. Nível 6 — Arquitetura e produção
+* Docker,
+* Cloud,
+* Kubernetes,
+* observabilidade,
+* escalabilidade e
+* sistemas distribuídos.
 
-33. Como avaliar seu nível de conhecimento
-Nível	O que consegue fazer
-Iniciante	Criar scripts e resolver problemas básicos.
-Júnior	Desenvolver aplicações simples, organizadas e testáveis.
-Pleno	Desenvolver sistemas completos, APIs, integrações e arquiteturas.
-Sênior	Projetar soluções complexas, definir padrões e tomar decisões arquiteturais.
-Especialista	Dominar profundamente um domínio técnico e suas soluções.
+## 33. Como avaliar seu nível de conhecimento
+| Nível | O que consegue fazer |
+| ----- | -------------------- |
+| Iniciante | Criar scripts e resolver problemas básicos. |
+| Júnior | Desenvolver aplicações simples, organizadas e testáveis. |
+| Pleno | Desenvolver sistemas completos, APIs, integrações e arquiteturas. |
+| Sênior | Projetar soluções complexas, definir padrões e tomar decisões arquiteturais. |
+| Especialista | Dominar profundamente um domínio técnico e suas soluções. |
+
 Esses níveis são referências, não critérios universais de contratação.
-34. Projetos práticos para consolidar o conhecimento
-Sugiro construir projetos progressivamente mais complexos:
+
+## 34. Projetos práticos para consolidar o conhecimento
+### Sugiro construir projetos progressivamente mais complexos:
 1. Calculadora com tratamento de exceções.
 2. Gerenciador de tarefas com POO.
 3. Sistema CRUD com SQLite.

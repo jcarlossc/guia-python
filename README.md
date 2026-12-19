@@ -32,9 +32,9 @@ Não é necessário dominar absolutamente tudo para trabalhar com Python. Alguns
 * Truthy e Falsy.
 * Estruturas condicionais (if, elif, else).
 * Estruturas de repetição (for, while).
-* break, continue e pass.
-* Desempacotamento de variáveis.
-* Operador walrus (:=).
+* break, continue e pass: instruções `pass`, `continue` e `break` em Python são usadas para alterar o fluxo de um loop de diferentes maneiras. Aqui está o que você precisa saber para usá-las de forma eficaz.
+* Desempacotamento de variáveis: desempacotar (ou unpacking) é extrair os elementos de uma estrutura iterável — como tupla, lista, string ou dicionário — e atribuí-los a várias variáveis em uma única linha, seguindo a ordem dos itens.
+* Operador walrus (:=): atribui um valor a uma variável e já retorna esse valor para ser usado dentro da mesma expressão.
 * Pattern Matching (match/case).
 ## 2. Tipos de dados e estruturas de dados
 ### Tipos primitivos

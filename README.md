@@ -10,7 +10,7 @@ Não é necessário dominar absolutamente tudo para trabalhar com Python. Alguns
 * Instalação e configuração do Python.
 * Interpretador Python.
 * Versões do Python e compatibilidade.
-* Sintaxe e indentação.
+* Sintaxe e indentação: sintaxe é o conjunto de regras de escrita da linguagem e a indentação (o recuo no início da linha) faz parte dessa sintaxe para definir blocos de código.
 * Palavras reservadas.
 * Identificadores e convenções de nomenclatura.
 * Variáveis e constantes.
